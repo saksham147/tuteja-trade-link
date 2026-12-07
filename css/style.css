@@ -505,8 +505,32 @@ textarea { resize: vertical; }
   .form, .contact__info { padding: 32px 22px; }
   .hero__visual { height: 240px; gap: 10px; }
   #contact { padding-bottom: calc(72px + var(--r-lg)); }
-  .footer__main { flex-direction: column; justify-content: center; text-align: center; padding-bottom: 84px; }
-  .footer__copy { margin-right: 0; }
-  .footer__links { justify-content: center; }
+  /* phone footer: stacked, centred, roomy tap targets, divider above the copyright */
+  .footer__main { flex-direction: column; justify-content: center; text-align: center; gap: 22px; padding-top: 40px; padding-bottom: 24px; }
+  .footer__links { justify-content: center; gap: 8px; }
+  .footer__links a { padding: 9px 18px; border-radius: var(--pill); background: rgba(255,255,255,.06); }
+  .footer__links a:hover { background: rgba(255,255,255,.12); }
+  .footer__copy { margin-right: 0; width: 100%; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.1); }
   .logo__text { font-size: 1.3rem; }
+  /* phone spacing */
+  .section__head { margin-bottom: 32px; }
+  .hero__grid { gap: 40px; }
+  .about { gap: 44px; }
+  .hero__subtitle { margin-bottom: 28px; }
+  /* hero buttons: full width, same size */
+  .hero__actions { flex-direction: column; gap: 12px; }
+  .hero__actions .btn { width: 100%; }
+  /* cookie bar: equal buttons across the full width */
+  .cookie { left: 12px; right: 12px; bottom: 12px; }
+  .cookie__box { padding: 18px; gap: 14px; }
+  .cookie__actions { width: 100%; }
+  .cookie__actions .btn { flex: 1; }
+  .modal__box { padding: 30px 22px; }
+  .to-top { right: 14px; bottom: 14px; width: 46px; height: 46px; }
+}
+
+@media (max-width: 380px) {
+  .hero__visual { height: 200px; }
+  .cat__head { gap: 10px; }
+  .cat__count { margin-left: 52px; }
 }
