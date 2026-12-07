@@ -68,6 +68,14 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
   }
 
+  /* ---------- Open a product category from a #cat-… link (e.g. footer) ---------- */
+  const openCat = () => {
+    const cat = location.hash.startsWith("#cat-") && document.querySelector(location.hash);
+    if (cat && cat.tagName === "DETAILS") cat.open = true;
+  };
+  openCat();
+  window.addEventListener("hashchange", openCat);
+
   /* ---------- Cookie banner ---------- */
   const cookie = document.getElementById("cookie");
   const getConsent = () => { try { return localStorage.getItem("cookieConsent"); } catch { return null; } };
@@ -105,12 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const status = document.getElementById("formStatus");
   const submitBtn = document.getElementById("submitBtn");
 
-  if (!form) return; // page without the contact form (e.g. a product page)
-
-  // pre-select the product when coming from a product page (?product=…)
-  const wanted = new URLSearchParams(location.search).get("product");
-  const productSelect = document.getElementById("product");
-  if (wanted && [...productSelect.options].some((o) => o.value === wanted)) productSelect.value = wanted;
+  if (!form) return;
 
   message.addEventListener("input", () => { charCount.textContent = message.value.length; });
 
