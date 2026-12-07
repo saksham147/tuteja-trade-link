@@ -85,35 +85,39 @@
           <h2>Our Products</h2>
         </header>
 
-        <!-- Product categories: sub-product names show as cards; click one to read its description -->
+        <!-- Product categories: the button opens the sub-product cards; click a card to read its description -->
         <div class="cats">
           <article class="cat reveal" id="cat-printing">
             <div class="cat__media">
               <img class="cat__img" src="image/printing-paper.jpg" alt="Reels of white printing paper in a warehouse" width="1200" height="900" loading="lazy">
             </div>
             <div class="cat__body">
-              <header class="cat__head">
-                <span class="cat__num">01</span>
-                <h3 class="cat__name">Printing Paper</h3>
-                <span class="cat__count">4 grades</span>
-              </header>
-              <div class="subs">
-                <details class="sub">
-                  <summary>Woodfree Uncoated Paper</summary>
-                  <p>Woodfree uncoated paper, also known as offset paper, is available in a wide range of grammages and colours.</p>
-                </details>
-                <details class="sub">
-                  <summary>Woodfree Coated Paper</summary>
-                  <p>Woodfree coated paper is available in grammages ranging from 80 GSM to 400 GSM. This grade is ideal for high-end magazines, promotional materials, and stationery products such as calendars.</p>
-                </details>
-                <details class="sub">
-                  <summary>Book Paper</summary>
-                  <p>Bulky book paper is an uncoated graphical paper grade suitable for printing books and publications, as well as manufacturing stationery products.</p>
-                </details>
-                <details class="sub">
-                  <summary>Copier Paper</summary>
-                  <p>We offer A4 copier paper in grammages ranging from 70 GSM to 90 GSM, with various brightness levels starting at 90%.</p>
-                </details>
+              <h3 class="cat__title">
+                <button class="cat__head" type="button" aria-expanded="true" aria-controls="cat-printing-list">
+                  <span class="cat__num">01</span>
+                  <span class="cat__name">Printing Paper</span>
+                  <span class="cat__count">4 grades</span>
+                </button>
+              </h3>
+              <div class="cat__list" id="cat-printing-list">
+                <div class="subs">
+                  <details class="sub">
+                    <summary>Woodfree Uncoated Paper</summary>
+                    <p>Woodfree uncoated paper, also known as offset paper, is available in a wide range of grammages and colours.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Woodfree Coated Paper</summary>
+                    <p>Woodfree coated paper is available in grammages ranging from 80 GSM to 400 GSM. This grade is ideal for high-end magazines, promotional materials, and stationery products such as calendars.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Book Paper</summary>
+                    <p>Bulky book paper is an uncoated graphical paper grade suitable for printing books and publications, as well as manufacturing stationery products.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Copier Paper</summary>
+                    <p>We offer A4 copier paper in grammages ranging from 70 GSM to 90 GSM, with various brightness levels starting at 90%.</p>
+                  </details>
+                </div>
               </div>
             </div>
           </article>
@@ -122,48 +126,52 @@
               <img class="cat__img" src="image/packaging-paper-board.jpg" alt="Reels of brown kraft packaging paper in a warehouse" width="1200" height="900" loading="lazy">
             </div>
             <div class="cat__body">
-              <header class="cat__head">
-                <span class="cat__num">02</span>
-                <h3 class="cat__name">Packaging Paper &amp; Board</h3>
-                <span class="cat__count">8 grades</span>
-              </header>
-              <h4 class="cat__group">Kraft Grades</h4>
-              <div class="subs">
-                <details class="sub">
-                  <summary>Kraftliner Board (KLB)</summary>
-                  <p>A high-grammage paper used in the production of boxes and corrugated packaging.</p>
-                </details>
-                <details class="sub">
-                  <summary>Coated &amp; Uncoated White Top Kraft Liner</summary>
-                  <p>White top liners are designed to meet the requirements of premium packaging, offering a bright, high-quality surface and excellent printability.</p>
-                </details>
-                <details class="sub">
-                  <summary>Semi Chemical Fluting</summary>
-                  <p>Semi-chemical flutings are developed to deliver reliable performance under demanding conditions.</p>
-                </details>
-                <details class="sub">
-                  <summary>Natural Kraft</summary>
-                  <p>Unbleached or natural kraft paper is best known for its high strength and is predominantly brown in colour.</p>
-                </details>
-                <details class="sub">
-                  <summary>Bleached Kraft</summary>
-                  <p>Many industries choose bleached kraft paper for its high strength and smooth, attractive finish.</p>
-                </details>
-                <details class="sub">
-                  <summary>MG Kraft</summary>
-                  <p>MG kraft offers qualities similar to machine-finished (MF) kraft but features a smooth, glossy finish on one side due to its special coating.</p>
-                </details>
-              </div>
-              <h4 class="cat__group">Packaging &amp; Carton Board</h4>
-              <div class="subs">
-                <details class="sub">
-                  <summary>Folding Box Board (FBB)</summary>
-                  <p>Folding boxboard is an effective, high-quality packaging solution.</p>
-                </details>
-                <details class="sub">
-                  <summary>SBS Board</summary>
-                  <p>SBS board is commonly used for premium packaging of products such as cosmetics, electronics, and luxury goods.</p>
-                </details>
+              <h3 class="cat__title">
+                <button class="cat__head" type="button" aria-expanded="true" aria-controls="cat-packaging-list">
+                  <span class="cat__num">02</span>
+                  <span class="cat__name">Packaging Paper &amp; Board</span>
+                  <span class="cat__count">8 grades</span>
+                </button>
+              </h3>
+              <div class="cat__list" id="cat-packaging-list">
+                <h4 class="cat__group">Kraft Grades</h4>
+                <div class="subs">
+                  <details class="sub">
+                    <summary>Kraftliner Board (KLB)</summary>
+                    <p>A high-grammage paper used in the production of boxes and corrugated packaging.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Coated &amp; Uncoated White Top Kraft Liner</summary>
+                    <p>White top liners are designed to meet the requirements of premium packaging, offering a bright, high-quality surface and excellent printability.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Semi Chemical Fluting</summary>
+                    <p>Semi-chemical flutings are developed to deliver reliable performance under demanding conditions.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Natural Kraft</summary>
+                    <p>Unbleached or natural kraft paper is best known for its high strength and is predominantly brown in colour.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Bleached Kraft</summary>
+                    <p>Many industries choose bleached kraft paper for its high strength and smooth, attractive finish.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>MG Kraft</summary>
+                    <p>MG kraft offers qualities similar to machine-finished (MF) kraft but features a smooth, glossy finish on one side due to its special coating.</p>
+                  </details>
+                </div>
+                <h4 class="cat__group">Packaging &amp; Carton Board</h4>
+                <div class="subs">
+                  <details class="sub">
+                    <summary>Folding Box Board (FBB)</summary>
+                    <p>Folding boxboard is an effective, high-quality packaging solution.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>SBS Board</summary>
+                    <p>SBS board is commonly used for premium packaging of products such as cosmetics, electronics, and luxury goods.</p>
+                  </details>
+                </div>
               </div>
             </div>
           </article>
@@ -172,14 +180,18 @@
               <img class="cat__img" src="image/waste-paper.jpg" alt="Baled waste paper and old corrugated cartons" width="620" height="462" loading="lazy">
             </div>
             <div class="cat__body">
-              <header class="cat__head">
-                <span class="cat__num">03</span>
-                <h3 class="cat__name">Waste Paper</h3>
-                <span class="cat__count">2 grades</span>
-              </header>
-              <div class="subs">
-                <div class="sub sub--plain">OCC (Old Corrugated Containers)</div>
-                <div class="sub sub--plain">ONP (Old Newsprint)</div>
+              <h3 class="cat__title">
+                <button class="cat__head" type="button" aria-expanded="true" aria-controls="cat-waste-list">
+                  <span class="cat__num">03</span>
+                  <span class="cat__name">Waste Paper</span>
+                  <span class="cat__count">2 grades</span>
+                </button>
+              </h3>
+              <div class="cat__list" id="cat-waste-list">
+                <div class="subs">
+                  <div class="sub sub--plain">OCC (Old Corrugated Containers)</div>
+                  <div class="sub sub--plain">ONP (Old Newsprint)</div>
+                </div>
               </div>
             </div>
           </article>

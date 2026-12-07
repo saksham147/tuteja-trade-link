@@ -68,6 +68,29 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
   }
 
+  /* ---------- Product categories: expand / collapse ---------- */
+  // Without JS every list stays open; with JS they start closed.
+  const setCat = (btn, open) => {
+    btn.setAttribute("aria-expanded", String(open));
+    document.getElementById(btn.getAttribute("aria-controls")).hidden = !open;
+    btn.closest(".cat").classList.toggle("is-open", open);
+  };
+  const catButtons = document.querySelectorAll(".cat__head");
+  catButtons.forEach((btn) => {
+    setCat(btn, false);
+    btn.addEventListener("click", () => setCat(btn, btn.getAttribute("aria-expanded") !== "true"));
+    // clicking the photo also toggles
+    btn.closest(".cat").querySelector(".cat__media").addEventListener("click", () => btn.click());
+  });
+  // open a category reached through a #cat-… link (e.g. footer)
+  const openFromHash = () => {
+    const cat = location.hash.startsWith("#cat-") && document.querySelector(location.hash);
+    const btn = cat && cat.querySelector(".cat__head");
+    if (btn) setCat(btn, true);
+  };
+  openFromHash();
+  window.addEventListener("hashchange", openFromHash);
+
   /* ---------- Cookie banner ---------- */
   const cookie = document.getElementById("cookie");
   const getConsent = () => { try { return localStorage.getItem("cookieConsent"); } catch { return null; } };
