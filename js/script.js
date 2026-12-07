@@ -54,37 +54,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
   toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
-  /* ---------- Reveal on scroll + counters ---------- */
-  const formatNum = (n) => n.toLocaleString("en-US");
-
-  const animateCounter = (el) => {
-    const target = Number(el.dataset.target);
-    const suffix = el.dataset.suffix || "";
-    const duration = 1800;
-    const start = performance.now();
-    const step = (now) => {
-      const p = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = formatNum(Math.round(target * eased)) + suffix;
-      if (p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  };
-
+  /* ---------- Reveal on scroll ---------- */
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
         entry.target.classList.add("visible");
-        const num = entry.target.querySelector(".stat__num");
-        if (num) animateCounter(num);
         io.unobserve(entry.target);
       });
     }, { threshold: 0.15 });
     document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
   } else {
     document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
-    document.querySelectorAll(".stat__num").forEach(animateCounter);
   }
 
   /* ---------- Cookie banner ---------- */
