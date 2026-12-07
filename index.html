@@ -13,31 +13,11 @@
 </head>
 <body>
 
-  <!-- Top info bar -->
-  <div class="topbar">
-    <div class="container topbar__inner">
-      <span class="topbar__item">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-        Indore, Madhya Pradesh, India
-      </span>
-      <span class="topbar__links">
-        <a href="tel:+917974480300" class="topbar__item">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
-          +91 79744 80300
-        </a>
-        <a href="mailto:md@tutejatradelink.net" class="topbar__item">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-          md@tutejatradelink.net
-        </a>
-      </span>
-    </div>
-  </div>
-
   <!-- Header -->
   <header class="header" id="header">
     <div class="container header__inner">
       <a href="#top" class="logo" aria-label="Tuteja Trade Link – Home">
-        <span class="logo__text">Tuteja<small>Trade Link</small></span>
+        <span class="logo__text">TTL<small>Tuteja Trade Link</small></span>
       </a>
 
       <nav class="nav" id="nav">
@@ -85,102 +65,116 @@
           <h2>Our Products</h2>
         </header>
 
-        <!-- Product categories: click one to open its sub-products -->
+        <!-- Product categories: the button opens the sub-product cards; click a card to read its description -->
         <div class="cats">
-          <details class="cat reveal" id="cat-printing" name="cats">
-            <summary>
+          <article class="cat reveal" id="cat-printing">
+            <div class="cat__media">
               <img class="cat__img" src="image/printing-paper.jpg" alt="Reels of white printing paper in a warehouse" width="1200" height="900" loading="lazy">
-              <span class="cat__num">01</span>
-              <span class="cat__name">Printing Paper</span>
-              <span class="cat__count">4 grades</span>
-            </summary>
+            </div>
             <div class="cat__body">
-              <div class="subs">
-                <article class="sub">
-                  <h4>Woodfree Uncoated Paper</h4>
-                  <p>Woodfree uncoated paper, also known as offset paper, is available in a wide range of grammages and colours.</p>
-                </article>
-                <article class="sub">
-                  <h4>Woodfree Coated Paper</h4>
-                  <p>Woodfree coated paper is available in grammages ranging from 80 GSM to 400 GSM. This grade is ideal for high-end magazines, promotional materials, and stationery products such as calendars.</p>
-                </article>
-                <article class="sub">
-                  <h4>Book Paper</h4>
-                  <p>Bulky book paper is an uncoated graphical paper grade suitable for printing books and publications, as well as manufacturing stationery products.</p>
-                </article>
-                <article class="sub">
-                  <h4>Copier Paper</h4>
-                  <p>We offer A4 copier paper in grammages ranging from 70 GSM to 90 GSM, with various brightness levels starting at 90%.</p>
-                </article>
+              <h3 class="cat__title">
+                <button class="cat__head" type="button" aria-expanded="true" aria-controls="cat-printing-list">
+                  <span class="cat__num">01</span>
+                  <span class="cat__name">Printing Paper</span>
+                  <span class="cat__count">4 grades</span>
+                </button>
+              </h3>
+              <div class="cat__list" id="cat-printing-list">
+                <div class="subs">
+                  <details class="sub">
+                    <summary>Woodfree Uncoated Paper</summary>
+                    <p>Woodfree uncoated paper, also known as offset paper, is available in a wide range of grammages and colours.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Woodfree Coated Paper</summary>
+                    <p>Woodfree coated paper is available in grammages ranging from 80 GSM to 400 GSM. This grade is ideal for high-end magazines, promotional materials, and stationery products such as calendars.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Book Paper</summary>
+                    <p>Bulky book paper is an uncoated graphical paper grade suitable for printing books and publications, as well as manufacturing stationery products.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Copier Paper</summary>
+                    <p>We offer A4 copier paper in grammages ranging from 70 GSM to 90 GSM, with various brightness levels starting at 90%.</p>
+                  </details>
+                </div>
               </div>
             </div>
-          </details>
-          <details class="cat reveal" id="cat-packaging" name="cats">
-            <summary>
+          </article>
+          <article class="cat reveal" id="cat-packaging">
+            <div class="cat__media">
               <img class="cat__img" src="image/packaging-paper-board.jpg" alt="Reels of brown kraft packaging paper in a warehouse" width="1200" height="900" loading="lazy">
-              <span class="cat__num">02</span>
-              <span class="cat__name">Packaging Paper &amp; Board</span>
-              <span class="cat__count">8 grades</span>
-            </summary>
+            </div>
             <div class="cat__body">
-              <h3 class="cat__group">Kraft Grades</h3>
-              <div class="subs">
-                <article class="sub">
-                  <h4>Kraftliner Board (KLB)</h4>
-                  <p>A high-grammage paper used in the production of boxes and corrugated packaging.</p>
-                </article>
-                <article class="sub">
-                  <h4>Coated &amp; Uncoated White Top Kraft Liner</h4>
-                  <p>White top liners are designed to meet the requirements of premium packaging, offering a bright, high-quality surface and excellent printability.</p>
-                </article>
-                <article class="sub">
-                  <h4>Semi Chemical Fluting</h4>
-                  <p>Semi-chemical flutings are developed to deliver reliable performance under demanding conditions.</p>
-                </article>
-                <article class="sub">
-                  <h4>Natural Kraft</h4>
-                  <p>Unbleached or natural kraft paper is best known for its high strength and is predominantly brown in colour.</p>
-                </article>
-                <article class="sub">
-                  <h4>Bleached Kraft</h4>
-                  <p>Many industries choose bleached kraft paper for its high strength and smooth, attractive finish.</p>
-                </article>
-                <article class="sub">
-                  <h4>MG Kraft</h4>
-                  <p>MG kraft offers qualities similar to machine-finished (MF) kraft but features a smooth, glossy finish on one side due to its special coating.</p>
-                </article>
-              </div>
-              <h3 class="cat__group">Packaging &amp; Carton Board</h3>
-              <div class="subs">
-                <article class="sub">
-                  <h4>Folding Box Board (FBB)</h4>
-                  <p>Folding boxboard is an effective, high-quality packaging solution.</p>
-                </article>
-                <article class="sub">
-                  <h4>SBS Board</h4>
-                  <p>SBS board is commonly used for premium packaging of products such as cosmetics, electronics, and luxury goods.</p>
-                </article>
+              <h3 class="cat__title">
+                <button class="cat__head" type="button" aria-expanded="true" aria-controls="cat-packaging-list">
+                  <span class="cat__num">02</span>
+                  <span class="cat__name">Packaging Paper &amp; Board</span>
+                  <span class="cat__count">8 grades</span>
+                </button>
+              </h3>
+              <div class="cat__list" id="cat-packaging-list">
+                <h4 class="cat__group">Kraft Grades</h4>
+                <div class="subs">
+                  <details class="sub">
+                    <summary>Kraftliner Board (KLB)</summary>
+                    <p>A high-grammage paper used in the production of boxes and corrugated packaging.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Coated &amp; Uncoated White Top Kraft Liner</summary>
+                    <p>White top liners are designed to meet the requirements of premium packaging, offering a bright, high-quality surface and excellent printability.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Semi Chemical Fluting</summary>
+                    <p>Semi-chemical flutings are developed to deliver reliable performance under demanding conditions.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Natural Kraft</summary>
+                    <p>Unbleached or natural kraft paper is best known for its high strength and is predominantly brown in colour.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>Bleached Kraft</summary>
+                    <p>Many industries choose bleached kraft paper for its high strength and smooth, attractive finish.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>MG Kraft</summary>
+                    <p>MG kraft offers qualities similar to machine-finished (MF) kraft but features a smooth, glossy finish on one side due to its special coating.</p>
+                  </details>
+                </div>
+                <h4 class="cat__group">Packaging &amp; Carton Board</h4>
+                <div class="subs">
+                  <details class="sub">
+                    <summary>Folding Box Board (FBB)</summary>
+                    <p>Folding boxboard is an effective, high-quality packaging solution.</p>
+                  </details>
+                  <details class="sub">
+                    <summary>SBS Board</summary>
+                    <p>SBS board is commonly used for premium packaging of products such as cosmetics, electronics, and luxury goods.</p>
+                  </details>
+                </div>
               </div>
             </div>
-          </details>
-          <details class="cat reveal" id="cat-waste" name="cats">
-            <summary>
+          </article>
+          <article class="cat reveal" id="cat-waste">
+            <div class="cat__media">
               <img class="cat__img" src="image/waste-paper.jpg" alt="Baled waste paper and old corrugated cartons" width="620" height="462" loading="lazy">
-              <span class="cat__num">03</span>
-              <span class="cat__name">Waste Paper</span>
-              <span class="cat__count">2 grades</span>
-            </summary>
+            </div>
             <div class="cat__body">
-              <div class="subs">
-                <article class="sub">
-                  <h4>OCC (Old Corrugated Containers)</h4>
-                </article>
-                <article class="sub">
-                  <h4>ONP (Old Newsprint)</h4>
-                </article>
+              <h3 class="cat__title">
+                <button class="cat__head" type="button" aria-expanded="true" aria-controls="cat-waste-list">
+                  <span class="cat__num">03</span>
+                  <span class="cat__name">Waste Paper</span>
+                  <span class="cat__count">2 grades</span>
+                </button>
+              </h3>
+              <div class="cat__list" id="cat-waste-list">
+                <div class="subs">
+                  <div class="sub sub--plain">OCC (Old Corrugated Containers)</div>
+                  <div class="sub sub--plain">ONP (Old Newsprint)</div>
+                </div>
               </div>
             </div>
-          </details>
+          </article>
         </div>
       </div>
     </section>
@@ -206,7 +200,6 @@
     <section class="section" id="contact">
       <div class="container contact">
         <aside class="contact__info reveal">
-          <span class="eyebrow eyebrow--light">Get in touch</span>
           <h2>Request a quote</h2>
           <p>Tell us what you need and we will get back to you with a non-binding offer.</p>
 
@@ -244,6 +237,7 @@
           <div class="field">
             <label for="company">Company name</label>
             <input type="text" id="company" name="Company" placeholder="Example Trading LLC" autocomplete="organization">
+            <small class="error"></small>
           </div>
 
           <div class="field">
@@ -300,41 +294,14 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="container footer__grid">
-      <div class="footer__brand">
-        <a href="#top" class="footer__logo">
-          <strong>Tuteja Trade Link</strong>
-        </a>
-        <p>Printing paper, packaging paper &amp; board and waste paper.</p>
-      </div>
-      <nav class="footer__col" aria-label="Company">
-        <h4>Company</h4>
+    <div class="container footer__main">
+      <a href="#top" class="logo footer__logo" aria-label="Tuteja Trade Link – back to top"><span class="logo__text">TTL<small>Tuteja Trade Link</small></span></a>
+      <nav class="footer__links" aria-label="Footer">
         <a href="#products">Products</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
-      <nav class="footer__col" aria-label="Products">
-        <h4>Products</h4>
-        <a href="#cat-printing">Printing Paper</a>
-        <a href="#cat-packaging">Packaging Paper &amp; Board</a>
-        <a href="#cat-waste">Waste Paper</a>
-      </nav>
-      <div class="footer__col footer__contact">
-        <h4>Contact</h4>
-        <p><b>Office</b>281, Vishnupuri N.X., Bhanwarkua Road, Indore 452001, Madhya Pradesh, India</p>
-        <p><b>Factory</b>Plot No. 9, Confectionery Park, Indore–Pithampur Road, Rau, Indore 453556, Madhya Pradesh, India</p>
-        <p><a href="tel:+917974480300">+91 79744 80300</a><br><a href="mailto:md@tutejatradelink.net">md@tutejatradelink.net</a></p>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <div class="container footer__bottom-inner">
-        <span>© <span id="year"></span> Tuteja Trade Link</span>
-        <span>
-          <a href="#" data-modal="terms">Terms</a> ·
-          <a href="#" data-modal="privacy">Privacy policy</a> ·
-          <a href="#" id="cookieSettings">Cookie settings</a>
-        </span>
-      </div>
+      <span class="footer__copy">© <span id="year"></span> Tuteja Trade Link</span>
     </div>
   </footer>
 
@@ -346,7 +313,7 @@
   <!-- Cookie banner (bottom bar) -->
   <div class="cookie" id="cookie" hidden>
     <div class="cookie__box">
-      <p><b>Privacy settings.</b> This site only uses technically necessary storage. External fonts are loaded to display the page. You can change your choice any time via “Cookie settings” in the footer.</p>
+      <p><b>Privacy settings.</b> This site only uses technically necessary storage. External fonts are loaded to display the page.</p>
       <div class="cookie__actions">
         <button class="btn btn--ghost btn--sm" data-cookie="declined">Decline</button>
         <button class="btn btn--primary btn--sm" data-cookie="accepted">Accept all</button>
@@ -354,15 +321,7 @@
     </div>
   </div>
 
-  <!-- Modals -->
-  <div class="modal" id="modal-terms" hidden>
-    <div class="modal__box">
-      <button class="modal__close" aria-label="Close">&times;</button>
-      <h2>Terms</h2>
-      <p>TUTEJA TRADE LINK<br>281, Vishnupuri N.X., Bhanwarkua Road, Indore 452001, Madhya Pradesh, India</p>
-      <p class="ph">[Add your terms of use]</p>
-    </div>
-  </div>
+  <!-- Privacy policy pop-up (opened from the form) -->
   <div class="modal" id="modal-privacy" hidden>
     <div class="modal__box">
       <button class="modal__close" aria-label="Close">&times;</button>
