@@ -68,14 +68,6 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
   }
 
-  /* ---------- Open a product category from a #cat-… link (e.g. footer) ---------- */
-  const openCat = () => {
-    const cat = location.hash.startsWith("#cat-") && document.querySelector(location.hash);
-    if (cat && cat.tagName === "DETAILS") cat.open = true;
-  };
-  openCat();
-  window.addEventListener("hashchange", openCat);
-
   /* ---------- Cookie banner ---------- */
   const cookie = document.getElementById("cookie");
   const getConsent = () => { try { return localStorage.getItem("cookieConsent"); } catch { return null; } };
