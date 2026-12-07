@@ -134,7 +134,7 @@ span.ph { display: inline-block; }
 
 /* Text-only wordmark */
 .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.logo__text { font-family: var(--font-head); font-weight: 700; font-size: 1.5rem; color: var(--secondary); line-height: 1; letter-spacing: -.01em; }
+.logo__text { font-family: var(--font-head); font-weight: 700; font-size: 1.5rem; color: var(--primary); line-height: 1; letter-spacing: -.01em; }
 .logo__text small { display: block; font-family: "Barlow", Arial, sans-serif; font-size: .8rem; color: var(--secondary); letter-spacing: .01em; margin-top: 4px; font-weight: 600; }
 
 .nav { display: flex; gap: 4px; align-items: center; }
