@@ -11,6 +11,7 @@
   --primary-dark: #0c2b1f;     /* deeper green for large dark areas */
   --primary-deep: #081f16;
   --primary-light: #123d2c;    /* green used for small text */
+  --logo-green: #2f7a58;       /* lighter green for the TTL logo */
   --primary-soft: #e4e7e6;     /* light grey fill (pills, + buttons) */
   --secondary: #343a3a;        /* charcoal */
   --secondary-dark: #2a2f2f;   /* deeper charcoal (top bar) */
@@ -134,7 +135,7 @@ span.ph { display: inline-block; }
 
 /* Text-only wordmark */
 .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.logo__text { font-family: var(--font-head); font-weight: 700; font-size: 1.5rem; color: var(--primary); line-height: 1; letter-spacing: -.01em; }
+.logo__text { font-family: var(--font-head); font-weight: 700; font-size: 1.5rem; color: var(--logo-green); line-height: 1; letter-spacing: -.01em; }
 .logo__text small { display: block; font-family: "Barlow", Arial, sans-serif; font-size: .8rem; color: var(--secondary); letter-spacing: .01em; margin-top: 4px; font-weight: 600; }
 
 .nav { display: flex; gap: 4px; align-items: center; }
@@ -291,7 +292,7 @@ span.ph { display: inline-block; }
 /* ========== Contact ========== */
 /* contact: white band, cream card, white fields; the band runs under the footer's rounded corners */
 #contact { background: var(--white); padding-bottom: calc(110px + var(--r-lg)); }
-.contact { display: grid; grid-template-columns: .8fr 1.2fr; background: var(--cream); border-radius: var(--r-lg); box-shadow: var(--shadow-lg); overflow: hidden; }
+.contact { display: grid; grid-template-columns: .8fr 1.2fr; background: var(--white); border-radius: var(--r-lg); box-shadow: 0 0 0 1px rgba(52, 58, 58, .05), 0 0 14px rgba(52, 58, 58, .08), 0 0 44px rgba(18, 61, 44, .16); /* even on all four sides */ overflow: hidden; }
 /* the card sits on .container: drop its side padding so the green panel reaches the card edge */
 .container.contact { padding: 0; width: calc(100% - 32px); max-width: 1208px; }
 .contact__info {
@@ -311,6 +312,18 @@ span.ph { display: inline-block; }
 .info-list__icon { flex-shrink: 0; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.1); display: grid; place-items: center; }
 .info-list__icon svg { width: 19px; height: 19px; fill: var(--accent-light); }
 
+/* Office + factory maps inside the green panel, between the intro and the addresses */
+.locations { display: grid; gap: 22px; margin-top: 30px; }
+.location { padding: 16px; border-radius: var(--r); background: rgba(255,255,255,.06); }
+.location__title { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; color: var(--white); font-size: 1.05rem; font-weight: 600; }
+.location__title .info-list__icon { width: 36px; height: 36px; }
+.location__title .info-list__icon svg { width: 17px; height: 17px; }
+.location__map { display: block; width: 100%; height: 190px; border: 0; border-radius: var(--r-sm); background: #2c4a3d; box-shadow: 0 10px 24px -14px rgba(0,0,0,.6); }
+.location__addr { margin: 14px 0 10px; font-size: .93rem; line-height: 1.55; color: rgba(255,255,255,.85); }
+.location__link { display: inline-flex; align-items: center; gap: 6px; color: var(--accent-light); font-weight: 600; font-size: .88rem; text-decoration: none; }
+.location__link:hover { text-decoration: underline; }
+.locations + .info-list { margin-top: 26px; }
+
 .form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 24px; padding: 48px 44px; align-content: start; }
 .field { display: flex; flex-direction: column; min-width: 0; }
 .field--full { grid-column: 1 / -1; }
@@ -323,7 +336,7 @@ input[type="text"], input[type="email"], input[type="tel"], select, textarea {
   padding: 13px 16px;
   border: 1.5px solid transparent;
   border-radius: var(--r-sm);
-  background-color: var(--white);
+  background-color: var(--surface-2);   /* light grey fields on the white form */
   color: var(--ink);
   line-height: 1.4;
   transition: border-color .2s, box-shadow .2s, background-color .2s;
@@ -366,8 +379,8 @@ textarea { resize: vertical; }
 .footer a:hover { color: var(--primary); }
 .footer__main { display: flex; justify-content: space-between; align-items: center; gap: 14px 32px; flex-wrap: wrap; padding-top: 30px; padding-bottom: 30px; }
 .footer__logo { text-align: left; }
-.footer__logo .logo__text { color: var(--secondary); }   /* same TTL logo as the header, on the light grey footer */
-.footer__logo .logo__text small { color: var(--muted); }
+.footer__logo .logo__text { color: var(--logo-green); }   /* same TTL logo as the header, on the light grey footer */
+.footer__logo .logo__text small { color: var(--secondary); }
 .footer__links { display: flex; gap: 8px 28px; flex-wrap: wrap; }
 .footer__links a { font-weight: 500; }
 .footer__copy { color: var(--muted); font-size: .88rem; }
@@ -490,6 +503,8 @@ textarea { resize: vertical; }
   .section { padding: 72px 0; }
   #products { padding-top: calc(72px + var(--r-lg)); }
   .form { grid-template-columns: 1fr; }
+  .location__map { height: 180px; }
+  .location { padding: 14px; }
   .cat { padding: 12px; }
   .cat__head { gap: 12px; flex-wrap: wrap; }
   .cat__head::after { width: 38px; height: 38px; margin-left: auto; }
